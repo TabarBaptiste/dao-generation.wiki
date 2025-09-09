@@ -3,31 +3,6 @@
 > **PHP DAO Generator** est une extension Visual Studio Code qui génère automatiquement des classes **DAO** (Data Access Object) PHP à partir des tables d’une base de données MySQL / MariaDB.
 > Cette page est l’entrée principale du Wiki : installation, prise en main rapide, guides d’utilisation et liens vers la documentation technique.
 
----
-
-## Table des matières
-
-- [PHP DAO Generator — Wiki (Accueil)](#php-dao-generator--wiki-accueil)
-  - [Table des matières](#table-des-matières)
-  - [Présentation rapide](#présentation-rapide)
-  - [Installation](#installation)
-    - [Depuis la Marketplace](#depuis-la-marketplace)
-    - [Installer un `.vsix` localement](#installer-un-vsix-localement)
-    - [Développement (depuis le source)](#développement-depuis-le-source)
-  - [Prise en main (Quick Start)](#prise-en-main-quick-start)
-  - [Tour de l’interface (UI)](#tour-de-linterface-ui)
-  - [Génération de DAO — flux complet](#génération-de-dao--flux-complet)
-  - [Options de génération](#options-de-génération)
-  - [Export / Import de connexions](#export--import-de-connexions)
-  - [Dépannage rapide (FAQ)](#dépannage-rapide-faq)
-  - [Documentation développeur (détails techniques)](#documentation-développeur-détails-techniques)
-  - [Contribuer](#contribuer)
-  - [Ressources \& assets](#ressources--assets)
-  - [Licence \& contact](#licence--contact)
-  - [Remarques finales](#remarques-finales)
-
----
-
 ## Présentation rapide
 
 * **But** : automatiser la création de classes DAO PHP (CRUD + mapping attributs) à partir des tables SQL.
