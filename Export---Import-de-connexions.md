@@ -1,0 +1,2 @@
+* **Export** : possibilité de sauvegarder la liste des connexions en JSON. Option de chiffrement des mots de passe (mot de passe maître demandé).
+* **Import** : lecture d’un JSON exporté; si chiffré, le mot de passe de déchiffrement est demandé. Modes `Merge` ou `Replace`.
